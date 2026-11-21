@@ -14,13 +14,9 @@
 <br>
 ㅤ• UI/UX frontend design work
 <br>
-ㅤ• Content distribution services, TOTP & authentication security
+ㅤ• Content distribution services, TOTP & authentication security research
 <br>
 ㅤ• Cryptography
-<br>
-ㅤ• When I'm making things, my priority is to guarantee user security and UX
-<br>
-ㅤ• Trying to learn Java rn
 
 <h3>I use...</h3>
 
@@ -30,7 +26,7 @@
 <strong>Discord username:</strong> msentimental
 <br>
 <br>
-A lot of my repositories are old and not actively maintained but still present for historical purposes.
+The majority of my repositories are old and not actively maintained.
 <br>
 <br>
 
