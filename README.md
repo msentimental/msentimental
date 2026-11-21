@@ -20,7 +20,7 @@
 
 <h3>I use...</h3>
 
-![My Skills](https://simpleicons.dev/icons?icons=html5,css,javascript,python,nodedotjs,cloudflarepages,cloudflareworkers,discorddotjs&theme=light)
+![My Skills](https://simpleicons.dev/icons?icons=html5,css,javascript,python,tailwindcss,nodedotjs,cloudflarepages,cloudflareworkers,discorddotjs&theme=light)
 
 <h3>Contact</h3>
 <strong>Discord username:</strong> msentimental
