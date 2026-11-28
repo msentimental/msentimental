@@ -8,7 +8,7 @@
 <br>
 <strong>Kpak:</strong>
 <br>
-ㅤ• Local HTTPS proxy and messaging website
+ㅤ• Local adblocker filter/utility and messaging website
 <br>
 <strong>Other Projects and Interests:</strong>
 <br>
