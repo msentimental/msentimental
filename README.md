@@ -1,4 +1,4 @@
-<h1>Hi, I'm a fullstack developer</h1>
+<h1>👋 Hi, I'm a fullstack developer</h1>
 
 <h3>My Projects</h3>
 
