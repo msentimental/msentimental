@@ -14,7 +14,7 @@
 <br>
 ㅤ• UI/UX frontend design work
 <br>
-ㅤ• Content distribution services, TOTP & authentication security research
+ㅤ• Content distribution services & authentication security research
 <br>
 ㅤ• Cryptography
 
