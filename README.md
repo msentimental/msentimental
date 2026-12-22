@@ -30,6 +30,6 @@ The majority of my repositories are old and not actively maintained.
 <br>
 <br>
 
-![GitHub Streak](https://streak-stats.demolab.com?user=msentimental&theme=dark)
+![GitHub Streak](https://streak-stats.demolab.com/?user=msentimental&theme=dark&hide_border=true&border_radius=6&locale=en&timezone=PST&short_numbers=false&date_format=&mode=daily&exclude_days=&sections=total%2Ccurrent%2Clongest&card_width=495&card_height=195&type=svg&background-type=solid&properties=background)
 
 ![](https://komarev.com/ghpvc/?username=msentimental&color=blue)
